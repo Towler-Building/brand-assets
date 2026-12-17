@@ -42,7 +42,7 @@ Navy and Paper carry every layout. No accent as a large field. Text is Navy on l
 
 - Outfit Medium: brand headlines and the TOWLER line
 - Outfit Regular: supporting copy and BUILDING
-- IBM Plex Mono: hallmark licence cell only
+- IBM Plex Mono: only for "NSW LIC. 65350C" in the hallmark
 
 All three are free from [Google Fonts](https://fonts.google.com).
 
